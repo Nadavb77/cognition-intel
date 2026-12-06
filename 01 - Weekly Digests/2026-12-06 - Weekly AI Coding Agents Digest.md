@@ -1,0 +1,692 @@
+# Weekly AI Coding Agents Digest
+
+**Date:** 2026-12-06
+
+---
+
+## Executive Summary
+
+Minor changes were detected but none scored high enough (score ≥ 3) to warrant summarization. Details below.
+
+## Sources Checked
+
+- **devin-docs**: summarization failed — changes detected but not summarized
+- **cognition-blog**: checked, minor changes ignored
+- **devin-release-notes**: checked, minor changes ignored
+- **claude-code-docs**: no completed checks yet
+- **github-copilot-docs**: summarization failed — changes detected but not summarized
+- **github-copilot-coding-agent**: checked, no significant changes
+- **cursor-docs**: checked, minor changes ignored
+- **factory-docs**: summarization failed — changes detected but not summarized
+- **coderabbit-docs**: summarization failed — changes detected but not summarized
+
+## System Status
+
+- 4/9 sources checked successfully
+- 4 failed sources
+- No secrets printed
+- Digest generated successfully
+
+## Minor Changes Ignored
+
+### devin-docs
+
+- **https://docs.devin.ai** (score 4, product): The changes on this page are purely mechanical and formatting-related. The headers were updated with 'Navigate to header:' prefix text for accessibility/navigation purposes, a YouTube video embed block was restructured, and raw configuration metadata (JSON) was appended to the end of the document. No actual documentation content regarding new features, API changes, deployment instructions, pricing, security, or integration updates was modified.
+- **https://docs.devin.ai/cli/enterprise/system-config** (score 1, integration): The documentation has been updated with new features and deployment instructions for Devin Desktop, a new proxy configuration option, and specific Windows MDM deployment instructions.
+- **https://docs.devin.ai/api-reference/v3/automations/get-organizations-automations-schemas** (score 1, product): The documentation for the 'Get automation event schemas' API endpoint has been updated with new features and API changes. Specifically, a new Devin mode ('fast-ultra') has been added, and two new configuration fields ('script_check_available' and 'skills_serve_playbooks') have been introduced to the automation schemas response.
+- **https://docs.devin.ai/llms.txt** (score 1, pricing): The documentation index has been restructured, revealing updates to API versions, security features, and integration requirements. Specifically, the API documentation now references 'Legacy API v1' and 'Legacy API v2', the GitLab self-managed integration version requirement has changed, and a new Federal Changelog has been added.
+- **https://docs.devin.ai/de/api-reference/v3/tags/put-enterprise-organizations-default-tag** (score 1, product): The API documentation for setting the organization's default tag was updated to include a new HTTP 410 error response status and its corresponding JSON schema definition.
+- **https://docs.devin.ai/admin/security.md** (score 1, security): The documentation was updated to reflect a change in how users opt out of model training data collection, specifying the exact UI path in the settings menu.
+- **https://docs.devin.ai/product-guides/automations.md** (score 5, integration): Judge response not valid JSON — defaulting to meaningful.
+- **https://docs.devin.ai/de/api-reference/v3/schedules/get-organizations-schedule** (score 1, product): The API documentation for retrieving an organization schedule was updated to add a new HTTP status code (410 Gone) to the response specification.
+- **https://docs.devin.ai/desktop/changelog.md** (score 1, product): The documentation was updated with release notes for several new versions (v3.11.228 through v3.15.14), introducing major new features, security policies, and integration updates that match the user's monitoring goal.
+- **https://docs.devin.ai/api-reference/v3/code-scans/organizations-code-scans-metrics** (score 1, product): The API documentation for 'Get Code Scan Metrics' was updated to include a new HTTP 410 response status code and its corresponding error schema structure.
+- **https://docs.devin.ai/api-reference/v3/notes/organizations-knowledge-folders** (score 1, product): The API documentation for the 'Get knowledge folder structure with note counts' endpoint has been updated to include a new HTTP 410 error response code and its corresponding error schema structure.
+- **https://docs.devin.ai/cli/extensibility/skills/overview** (score 1, integration): The documentation was updated to include support for a new tool integration called 'Kiro' (.kiro/skills/ directories) and details on how Devin CLI imports configurations from other third-party tools like Claude, GitHub, and Codex.
+- **https://docs.devin.ai/de/api-reference/v3/notes/post-organizations-knowledge-notes** (score 1, product): The API documentation for creating organization-wide knowledge notes has been updated to include a new HTTP status response code (410 Gone) and has reordered the request/response payload fields.
+- **https://docs.devin.ai/de/desktop/troubleshooting/plugins-enterprise/eclipse** (score 4, product): The changes in the documentation are minor wording adjustments, translation phrasing updates in German, and structural navigation link updates (e.g., changing header anchors to 'Zur Kopfzeile navigieren'). The large block of added text at the end is raw JSON metadata containing configuration, styling, and navigation maps for the documentation site itself, rather than any actual updates to Devin's features, APIs, deployment instructions, pricing, or security.
+- **https://docs.devin.ai/de/enterprise/features/attribution-filtering** (score 3, product): The changes on this page are purely mechanical and formatting-related. They consist of minor header link text adjustments ('So funktioniert es' to 'Zur Kopfzeile navigieren: So funktioniert es'), a slight relocation of a static disclaimer block, and the addition of raw, minified JSON metadata at the end of the document. No new features, API changes, deployment instructions, pricing, security, or integration updates were introduced.
+- **https://docs.devin.ai/de/api-reference/v3/code-scans/enterprise-code-scans-profiles** (score 1, product): The API documentation for listing enterprise code scan profiles was updated to include a new HTTP 410 status code response, indicating a resource is gone/no longer available. This directly represents an API change, which is within the user's monitoring goal.
+- **https://docs.devin.ai/api-reference/v2/organizations/add-organization-members** (score 4, product): The changes on this page are purely mechanical and formatting-related. The invisible anchor links (represented by empty brackets) were updated to descriptive text links (e.g., '[Navigate to header: Authorization]'), and a large block of JSON metadata was appended to the end of the document. There are no actual changes to the Devin API, features, deployment instructions, pricing, security, or integration updates.
+- **https://docs.devin.ai/de/api-reference/v3/notes/organizations-knowledge-folders** (score 1, product): The API documentation for Devin's organizations knowledge folders endpoint has been updated to include a new HTTP 410 status code response, indicating a change in API behavior/error handling.
+- **https://docs.devin.ai/de/cli/adaptive** (score 4, integration): The changes on this page are minor wording adjustments, translation formatting updates (such as changing 'KI-Modell' to 'Modell' and adding 'Zur Kopfzeile navigieren' to headers), and the addition of raw metadata/configuration JSON at the end of the document. No new features, API changes, deployment instructions, pricing updates, or security changes were introduced.
+- **https://docs.devin.ai/de/integrations/pr-templates** (score 3, product): The changes on this page are purely mechanical and structural. They consist of adding navigation-assistive text to headers ('Zur Kopfzeile navigieren:') and appending a large block of internal configuration metadata (JSON containing docsConfig, navigation, and deployment details) to the end of the document. No actual documentation content regarding Devin's features, APIs, deployment instructions, pricing, security, or integrations has changed.
+- **https://docs.devin.ai/de/desktop/guide-for-admins** (score 1, product): The documentation was updated to reflect changes in integration links and feature names. Specifically, the link for the Model Context Protocol (MCP) configuration was updated from a Cascade-specific path to a Devin Local customizations path, and the 'Websuche' (Web search) and 'Deploys' feature toggles were removed from the Admin Portal central UI description list.
+- **https://docs.devin.ai/de/api-reference/v3/playbooks/post-enterprise-playbooks** (score 1, product): The documentation has been updated to announce a major feature migration: Playbooks are being migrated to Skills. It details how API requests will behave on migrated accounts (writing to Skills instead of Playbooks) and sets a deadline of October 24, 2026, for new accounts to start with Skills only.
+- **https://docs.devin.ai/cli/enterprise/windsurf-auth** (score 4, integration): The changes on this page are purely mechanical formatting updates, such as changing empty header links to descriptive text (e.g., 'Navigate to header: Overview') and appending a large block of metadata/configuration JSON at the end of the document. There are no updates to Devin features, API changes, deployment instructions, pricing, security, or integrations.
+- **https://docs.devin.ai/api-reference/release-notes** (score 1, product): The documentation has been updated with new v3 API features, security profile endpoints, and billing updates for November and October 2026, which directly matches the user's goal of tracking new features, API changes, security, and pricing/billing updates.
+- **https://docs.devin.ai/de/api-reference/v3/users/get-organization-user** (score 1, product): The API documentation for retrieving an organization user has been updated with new schema fields, including a new 'is_default' boolean field under role assignments, a new 'user_id' field location, and a new 410 error status code.
+- **https://docs.devin.ai/de/api-reference/v3/metrics/organizations-metrics-sessions** (score 1, product): The API documentation for retrieving session metrics has been updated with a new HTTP status code (410 Gone) and changes to the JSON response schema, including new fields and structural reordering.
+- **https://docs.devin.ai/de/api-reference/v3/service-users/delete-organizations-members-service-users** (score 1, product): The API documentation for deleting an organization service user has been updated with significant schema changes. Specifically, a new 'preferences' object containing 'memory_enabled' and 'memory_dreaming_enabled' boolean flags has been added to the response schema, and a new HTTP status code '410' has been introduced.
+- **https://docs.devin.ai/api-reference/v3/snapshot-setup/put-enterprise-blueprint** (score 1, product): The documentation for the 'Replace the enterprise blueprint's YAML contents' API endpoint has been updated with new API response codes, error schemas, behavior details, and a new Errors section.
+- **https://docs.devin.ai/de/cloud/outposts/reference** (score 1, product): The documentation updates introduce new features and API changes for Devin Outposts, specifically adding support for container images in session queues, image building on pools, and requirements for macOS desktop control permissions.
+- **https://docs.devin.ai/de/api-reference/getting-started/enterprise-quickstart** (score 4, product): The changes in the documentation are minor translation adjustments (e.g., translating 'Service-Benutzer' to 'Dienstbenutzer' in German) and formatting updates to the navigation headers. The large block of added text at the end is raw JSON metadata containing configuration, styling, and navigation maps for the documentation site itself, which does not represent any new features, API changes, deployment instructions, pricing, security, or integration updates.
+- **https://docs.devin.ai/admin/billing/self-serve** (score 1, pricing): The documentation has updated pricing, features, and integration details for the Teams plan. It details a shift from a seat-based model ($40/month per seat with full/flex seats) to a flat $80/month subscription model funded entirely by shared on-demand credits. It also introduces new features for Teams including SSO, Cost Controls (3 usage tiers), and a Free Mode (powered by SWE-2). Additionally, it notes that Jira and Microsoft Teams integrations are now restricted to the Enterprise plan.
+- **https://docs.devin.ai/desktop/models** (score 1, pricing): The documentation has been updated with new AI models (SWE-2.1, SWE-2 Flash, Claude Fable 5.2, Gemini 3.8 Flash), detailed pricing changes, promotional periods, and updates to the in-house SWE model family.
+- **New page**: https://docs.devin.ai/de/api-reference/v3/service-users/post-enterprise-service-user-api-keys
+- **New page**: https://docs.devin.ai/de/desktop/troubleshooting/windsurf-inotify-limits
+- **New page**: https://docs.devin.ai/api-reference/v2/api-keys/revoke-enterprise-api-key
+- **New page**: https://docs.devin.ai/api-reference/v3/security-profiles/patch-organizations-security-profile
+- **New page**: https://docs.devin.ai/api-reference/v1/secrets/list-secrets
+- **New page**: https://docs.devin.ai/de/enterprise/security-access/sso/guide
+- **New page**: https://docs.devin.ai/cli/introducing-devin-cli
+- **New page**: https://docs.devin.ai/api-reference/v3/devin-connect/list-enterprise-devin-connect-gateways
+- **New page**: https://docs.devin.ai/api-reference/v3/snapshot-setup/post-enterprise-blueprint-file
+- **New page**: https://docs.devin.ai/api-reference/v3/overview
+- **New page**: https://docs.devin.ai/de/get-started/first-run
+- **New page**: https://docs.devin.ai/de/api-reference/v3/security-profiles/patch-enterprise-security-profile-settings
+- **New page**: https://docs.devin.ai/integrations/gitlab
+- **New page**: https://docs.devin.ai/enterprise/overview
+- **New page**: https://docs.devin.ai/integrations/pr-templates
+- **New page**: https://docs.devin.ai/admin/billing
+- **New page**: https://docs.devin.ai/de/federal/getting-started
+- **New page**: https://docs.devin.ai/admin/billing/budgets
+- **New page**: https://docs.devin.ai/admin/billing/chatgpt
+- **New page**: https://docs.devin.ai/admin/billing/enterprise
+- **New page**: https://docs.devin.ai/admin/billing/usage
+- **New page**: https://docs.devin.ai/admin/billing/usage-policies
+- **New page**: https://docs.devin.ai/admin/billing/user-limits
+- **New page**: https://docs.devin.ai/admin/common-issues
+- **New page**: https://docs.devin.ai/admin/security
+- **New page**: https://docs.devin.ai/api-reference/authentication
+- **New page**: https://docs.devin.ai/api-reference/common-flows
+- **New page**: https://docs.devin.ai/api-reference/concepts/pagination
+- **New page**: https://docs.devin.ai/api-reference/getting-started/enterprise-quickstart
+- **New page**: https://docs.devin.ai/api-reference/getting-started/migration-guide
+- **New page**: https://docs.devin.ai/api-reference/getting-started/teams-quickstart
+- **New page**: https://docs.devin.ai/api-reference/personal-access-tokens
+- **New page**: https://docs.devin.ai/api-reference/overview
+- **New page**: https://docs.devin.ai/api-reference/terraform-provider
+- **New page**: https://docs.devin.ai/api-reference/v1/attachments/download-attachment-files
+- **New page**: https://docs.devin.ai/api-reference/v1/attachments/upload-files-for-devin-to-work-with
+- **New page**: https://docs.devin.ai/api-reference/v1/knowledge/create-knowledge
+- **New page**: https://docs.devin.ai/api-reference/v1/knowledge/delete-knowledge
+- **New page**: https://docs.devin.ai/api-reference/v1/knowledge/list-knowledge
+- **New page**: https://docs.devin.ai/api-reference/v1/knowledge/update-knowledge
+- **New page**: https://docs.devin.ai/api-reference/v1/overview
+- **New page**: https://docs.devin.ai/api-reference/v1/playbooks/create-playbook
+- **New page**: https://docs.devin.ai/de/api-reference/v3/security-profiles/post-organizations-security-profile
+- **New page**: https://docs.devin.ai/de/api-reference/v3/roles/roles
+- **New page**: https://docs.devin.ai/api-reference/v3/organization-settings/get-organization-default-platform
+- **New page**: https://docs.devin.ai/sdk/reference/classes/AcpSession
+- **New page**: https://docs.devin.ai/api-reference/v3/security-profiles/patch-enterprise-security-profile
+- **New page**: https://docs.devin.ai/release-notes/2026.md
+- **New page**: https://docs.devin.ai/api-reference/v2/members/delete-enterprise-member
+- **New page**: https://docs.devin.ai/desktop/acp
+- **New page**: https://docs.devin.ai/de/api-reference/v3/code-scans/enterprise-code-scans-start
+- **New page**: https://docs.devin.ai/work-with-devin/stacked-prs
+- **New page**: https://docs.devin.ai/essential-guidelines/instructing-devin-effectively
+- **New page**: https://docs.devin.ai/de/api-reference/v3/sessions/organizations-sessions-insights
+- **New page**: https://docs.devin.ai/api-reference/v3/service-users/get-members-service-user
+- **New page**: https://docs.devin.ai/de/api-reference/v3/guardrail-violations/organizations-guardrail-violations
+- **New page**: https://docs.devin.ai/de/federal/changelog
+- **New page**: https://docs.devin.ai/desktop/getting-started.md
+- **New page**: https://docs.devin.ai/de/api-reference/v3/playbooks/delete-organizations-playbooks-playbook-id
+- **New page**: https://docs.devin.ai/work-with-devin/bots/all-bots.md
+- **New page**: https://docs.devin.ai/cli/extensibility/mcp/configuration.md
+- **New page**: https://docs.devin.ai/cli/extensibility/mcp/overview
+- **New page**: https://docs.devin.ai/de/integrations/jira
+- **New page**: https://docs.devin.ai/de/api-reference/v3/code-scans/organizations-code-scans-profile
+- **New page**: https://docs.devin.ai/api-reference/v3/snapshot-setup/get-enterprise-blueprint
+- **New page**: https://docs.devin.ai/api-reference/v3/security-profiles/delete-organizations-security-profile
+- **New page**: https://docs.devin.ai/sdk/reference/interfaces/TurnStateEvent
+- **New page**: https://docs.devin.ai/de/api-reference/v3/consumption/organizations-consumption-daily-users
+- **Removed page**: https://docs.devin.ai/desktop/recommended-plugins
+- **Removed page**: https://docs.devin.ai/ja/api-reference/v1/playbooks/get-playbook
+- **Removed page**: https://docs.devin.ai/ja/api-reference/v1/attachments/upload-files-for-devin-to-work-with
+- **Removed page**: https://docs.devin.ai/ja/api-reference/v3/sessions/get-enterprise-session
+- **Removed page**: https://docs.devin.ai/it/api-reference/v2/members/list-roles
+- **Removed page**: https://docs.devin.ai/enterprise/security-access/ip-access-lists
+- **Removed page**: https://docs.devin.ai/it/desktop/changelog-next
+- **Removed page**: https://docs.devin.ai/ja/enterprise/security-access/sso/guide
+- **Removed page**: https://docs.devin.ai/ja/enterprise/features/devin-coach
+- **Removed page**: https://docs.devin.ai/ja/federal/security
+- **Removed page**: https://docs.devin.ai/pt-BR/api-reference/v2/org-group-limits/update-org-group-limits
+- **Removed page**: https://docs.devin.ai/pt-BR/use-cases/data-analysis
+- **Removed page**: https://docs.devin.ai/fr/api-reference/v3/notes/delete-enterprise-knowledge-notes-note-id
+- **Removed page**: https://docs.devin.ai/fr/desktop/acp-custom
+- **Removed page**: https://docs.devin.ai/fr/api-reference/v2/organizations/delete-organization-permission
+- **Removed page**: https://docs.devin.ai/it/integrations/self-hosted-scm-artifacts
+- **Removed page**: https://docs.devin.ai/it/enterprise/security-access/ip-access-lists
+- **Removed page**: https://docs.devin.ai/fr/enterprise/security-access/idp-groups
+- **Removed page**: https://docs.devin.ai/fr/windsurf/plugins/cascade/models
+- **Removed page**: https://docs.devin.ai/fr/onboard-devin/environment/blueprints
+- **Removed page**: https://docs.devin.ai/zh/api-reference/v1/attachments/upload-files-for-devin-to-work-with
+- **Removed page**: https://docs.devin.ai/pt-BR/api-reference/v3/sessions/get-organizations-session
+- **Removed page**: https://docs.devin.ai/pt-BR/desktop/cascade/arena
+- **Removed page**: https://docs.devin.ai/it/work-with-devin/mcp
+- **Removed page**: https://docs.devin.ai/zh/api-reference/v2/audit-logs
+- **Removed page**: https://docs.devin.ai/fr/desktop/changelog-next
+- **Removed page**: https://docs.devin.ai/es/cloud/outposts/quickstart
+- **Removed page**: https://docs.devin.ai/ja/desktop/accounts/sso-scim
+- **Removed page**: https://docs.devin.ai/ja/api-reference/v3/ip-access-list/get-ip-access-list
+- **Removed page**: https://docs.devin.ai/es/api-reference/v3/playbooks/delete-organizations-playbooks-playbook-id
+- **Removed page**: https://docs.devin.ai/zh/api-reference/v3/ip-access-list/get-ip-access-list
+- **Removed page**: https://docs.devin.ai/es/desktop/cascade/arena
+- **Removed page**: https://docs.devin.ai/fr/onboard-devin/index-repo
+- **Removed page**: https://docs.devin.ai/pt-BR/cloud/outposts/partners
+- **Removed page**: https://docs.devin.ai/onboard-devin/agents-md.md
+- **Removed page**: https://docs.devin.ai/ja/release-notes/2025
+- **Removed page**: https://docs.devin.ai/es/api-reference/v2/members/delete-enterprise-member
+- **Removed page**: https://docs.devin.ai/pt-BR/api-reference/v1/playbooks/get-playbook
+- **Removed page**: https://docs.devin.ai/fr/desktop/accounts/domain-verification
+- **Removed page**: https://docs.devin.ai/ja/integrations/pylon
+- **Removed page**: https://docs.devin.ai/tutorial-library/post-training-modal
+- **Removed page**: https://docs.devin.ai/zh/api-reference/v3/notes/post-organizations-knowledge-notes
+- **Removed page**: https://docs.devin.ai/fr/desktop/accounts/api-reference/get-output
+- **Removed page**: https://docs.devin.ai/it/api-reference/v3/users/delete-members-users
+- **Removed page**: https://docs.devin.ai/de/api-reference/v2/org-group-limits/update-org-group-limits
+- **Removed page**: https://docs.devin.ai/zh/federal/api/acu-consumption
+- **Removed page**: https://docs.devin.ai/es/use-cases/examples/java-upgrades
+- **Removed page**: https://docs.devin.ai/de/api-reference/v2/members/delete-enterprise-member
+- **Removed page**: https://docs.devin.ai/es/onboard-devin/environment/macos-support
+- **Removed page**: https://docs.devin.ai/fr/essential-guidelines/sdlc-integration
+- **Removed page**: https://docs.devin.ai/pt-BR/federal/api/acu-caps
+- **Removed page**: https://docs.devin.ai/desktop/cascade/arena.md
+- **Removed page**: https://docs.devin.ai/it/windsurf/plugins/cascade/web-search
+- **Removed page**: https://docs.devin.ai/de/work-with-devin/dynamic-workflows
+- **Removed page**: https://docs.devin.ai/ja/desktop/troubleshooting/plugins-enterprise/jetbrains-proxy
+- **Removed page**: https://docs.devin.ai/cloud/outposts/reference.md
+- **Removed page**: https://docs.devin.ai/federal/compliance
+- **Removed page**: https://docs.devin.ai/tutorial-library/repo-setup
+- **Removed page**: https://docs.devin.ai/es/desktop/introducing-devin-desktop
+- **Removed page**: https://docs.devin.ai/it/federal/air-gapped/error-codes
+- **Removed page**: https://docs.devin.ai/enterprise/integrations/git-integrations
+- **Removed page**: https://docs.devin.ai/fr/api-reference/v3/metrics/metrics-sessions
+- **Removed page**: https://docs.devin.ai/it/api-reference/v3/sessions/post-organizations-sessions-archive
+- **Removed page**: https://docs.devin.ai/it/desktop/accounts/api-reference/cascade-analytics
+- **Removed page**: https://docs.devin.ai/ja/desktop/enterprise-policies
+- **Removed page**: https://docs.devin.ai/it/desktop/troubleshooting/windsurf-ssl-inspection
+- **Removed page**: https://docs.devin.ai/ja/api-reference/v3/organizations/post-organizations
+
+### cognition-blog
+
+- **https://cognition.ai/blog** (score 1, product): A new blog post announcing a major funding round and valuation has been published, and an existing post about a partnership was updated to replace references to 'Windsurf' with 'Devin Desktop'.
+
+### devin-release-notes
+
+- **https://docs.devin.ai/changelog** (score 2, product): The changes in the diff are limited to internal metadata, build IDs, client versions, search filter counts, and navigation structure updates within the page's JSON configuration. No actual release notes, changelog entries, new features, bug fixes, or deprecations were added or modified in the user-facing content.
+
+### github-copilot-docs
+
+- **https://docs.github.com/en/copilot/get-started/sdk-quickstart** (score 3, integration): The only changes detected are minor layout and navigation adjustments (sidebar and breadcrumb controls, and a minor table of contents heading adjustment). There are no updates to the actual Copilot documentation content, agent features, coding capabilities, enterprise deployment options, pricing, or integrations.
+- **https://docs.github.com/en/copilot/concepts/enterprise/cloud-agent-access** (score 1, deployment): The documentation links for 'Copilot cloud agent' and 'Copilot automations' have been updated to point to new conceptual and capability-based paths ('copilot-surfaces/copilot-on-github' and 'agent-capabilities/agent-powered-workflows-and-operations/about-automations'). This represents an integration and structural update to how agent features and capabilities are documented.
+- **https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli** (score 3, deployment): The only changes detected are minor sidebar navigation adjustments and a documentation link update ('About GitHub Copilot CLI' to 'GitHub Copilot CLI'). There are no updates to agent features, coding capabilities, enterprise deployment options, pricing, or integrations.
+- **https://docs.github.com/en/copilot/get-started/quickstart-for-using-github-copilot-in-your-ide** (score 3, product): The only changes detected are updates to internal documentation URL paths (link structure reorganization) and minor sidebar navigation layout adjustments. There are no updates to agent features, coding capabilities, enterprise deployment options, pricing, or integrations.
+- **https://docs.github.com/en/copilot/get-started/about-github-copilot** (score 1, product): The changes update enterprise deployment options (specifically clarifying payment methods and setup for GHE.com vs GitHub.com) and update the next steps integration/setup link.
+- **https://docs.github.com/en/copilot/concepts/models/auto-model-selection** (score 1, pricing): The document was updated to include a new 30% discount offer for users on the 'Copilot Max' plan when using auto model selection, which directly relates to the pricing and plan tracking goal.
+- **https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-mcp-usage/restrict-based-on-registry** (score 2, integration): The only changes detected are minor navigation and layout adjustments ('Scroll breadcrumbs left', 'Scroll breadcrumbs right') in the page chrome. There are no updates to the actual documentation content, agent features, enterprise deployment options, pricing, or integrations.
+- **https://docs.github.com/en/copilot/concepts/enterprise/agent-management** (score 3, security): The only changes in the document are minor link destination updates and sidebar navigation adjustments. There are no substantive updates to agent features, coding agent capabilities, enterprise deployment options, pricing, or integrations.
+- **https://docs.github.com/en/copilot** (score 1, product): The documentation index has been updated with new articles detailing agent capabilities (such as computer use and Copilot Memory) and enterprise deployment options (such as enterprise accounts for Copilot Business and enterprise-managed plugin standards).
+- **https://docs.github.com/en/copilot/how-tos/copilot-cli/cli-best-practices** (score 3, pricing): The changes on this page are limited to minor documentation link updates, sidebar navigation adjustments, and minor wording updates to link titles. There are no new agent features, coding agent capabilities, enterprise deployment options, pricing changes, or integration updates.
+- **https://docs.github.com/en/copilot/get-started/quickstart-copilot-app** (score 1, product): The documentation updates contain significant changes regarding enterprise deployment options (specifically detailing support for GitHub Enterprise Cloud with data residency and the lack of support for GitHub Enterprise Server) and updates to the agent session UI/integration workflows.
+- **https://docs.github.com/en/copilot/get-started/quickstart-for-using-github-copilot-on-github-com** (score 3, deployment): The only changes in the diff are related to the page navigation and layout (collapsing/expanding sidebars and breadcrumb scrolling). There are no updates to the actual content, agent features, coding capabilities, enterprise deployment, pricing, or integrations.
+- **https://docs.github.com/en/copilot/how-tos/administer-copilot/view-usage-and-adoption** (score 2, docs-only): The only changes detected are minor UI navigation elements ('Scroll breadcrumbs left', 'Scroll breadcrumbs right') being removed from the page header. There are no updates to Copilot docs regarding agent features, coding capabilities, enterprise deployment, pricing, or integrations.
+- **https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/session-data** (score 3, security): The only changes detected are minor wording adjustments (e.g., changing 'GitHub Copilot app' to 'The GitHub Copilot app' and 'Synced GitHub Copilot app session' to 'Synced session from the GitHub Copilot app') and minor layout/navigation updates. There are no new agent features, coding capabilities, enterprise deployment options, pricing changes, or integration updates.
+- **New page**: https://docs.github.com/en/copilot/tutorials/cloud-agent/pilot-cloud-agent
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/monitor-premium-requests
+- **New page**: https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/copilot-cli-in-github-actions
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-mobile
+- **New page**: https://docs.github.com/en/copilot/concepts/customizations/hooks
+- **New page**: https://docs.github.com/en/copilot/reference/github-copilot-app-reference/slash-commands
+- **New page**: https://docs.github.com/en/copilot/tutorials/roll-out-at-scale/govern-at-scale
+- **New page**: https://docs.github.com/en/copilot/reference/ai-models/model-comparison
+- **New page**: https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/using-local-sandboxing
+- **New page**: https://docs.github.com/en/copilot/tutorials/copilot-cookbook/communicate-effectively/creating-diagrams
+- **New page**: https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli
+- **New page**: https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use
+- **New page**: https://docs.github.com/en/copilot/tutorials/roll-out-at-scale/assign-licenses/choose-enterprise-plan
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/usage-and-billing
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension?tool=jetbrains
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills
+- **New page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/configure-runner-for-coding-agent
+- **New page**: https://docs.github.com/en/copilot/tutorials/copilot-cookbook/refactor-code
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-feature-matrix?tool=ides
+- **New page**: https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/changing-the-ai-model
+- **New page**: https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-engineering
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-feature-matrix
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing.md
+- **New page**: https://docs.github.com/en/copilot/concepts/customizations/mcp
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics
+- **New page**: https://docs.github.com/en/copilot/concepts/prompting-and-context/context-management
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/configure-custom-instructions/add-repository-instructions-in-your-ide?tool=visualstudio
+- **New page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/enable-custom-models
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-cloud-agent-in-your-ide
+- **New page**: https://docs.github.com/en/copilot/tutorials/roll-out-at-scale/govern-at-scale/resources-for-approval
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-config-dir-reference
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/work-with-multiple-sessions
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-feature-matrix?tool=jetbrains
+- **New page**: https://docs.github.com/en/copilot/tutorials/enhance-agent-mode-with-mcp
+- **New page**: https://docs.github.com/en/copilot/responsible-use/inline-suggestions
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/allowing-tools
+- **New page**: https://docs.github.com/en/copilot/how-tos/github-agentic-workflows/creating-github-agentic-workflows
+- **New page**: https://docs.github.com/en/copilot/reference/enterprise-administrators/policy-conflicts
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-the-firewall
+- **New page**: https://docs.github.com/en/copilot/how-tos/use-copilot-agents/copilot-memory/manage-as-administrator
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/configure-toolsets
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/model-multipliers-for-annual-plans
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/review-copilot-output
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-runners
+- **New page**: https://docs.github.com/en/copilot/concepts/customizations/plugins
+- **New page**: https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app
+- **New page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies
+- **New page**: https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides
+- **New page**: https://docs.github.com/en/copilot/tutorials/customization-library
+- **New page**: https://docs.github.com/en/copilot/tutorials/optimize-ai-usage
+- **New page**: https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/start-copilot-sessions
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/github-copilot-premium-requests
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions
+- **New page**: https://docs.github.com/en/copilot/how-tos/manage-your-account/disable-copilot-free
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-integrations/integrate-cloud-agent-with-slack
+- **New page**: https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-github-copilot-agents
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/speed-up-task-completion
+- **New page**: https://docs.github.com/en/copilot/how-tos/github-copilot-app
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/use-autopilot-mode
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/find-matching-code
+- **New page**: https://docs.github.com/en/copilot/reference/ai-models/supported-models
+- **New page**: https://docs.github.com/en/copilot/how-tos/github-copilot-app/using-automations
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-usage-metrics/interpret-copilot-metrics
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-sdk/setup/backend-services
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/automate-copilot-cli/automate-with-actions
+- **New page**: https://docs.github.com/en/copilot/responsible-use/chat
+- **New page**: https://docs.github.com/en/copilot/concepts/agent-capabilities/choosing-and-delegating-agent-work/getting-a-second-opinion
+- **New page**: https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces
+- **New page**: https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/dynamic-workflows
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli-in-actions
+- **New page**: https://docs.github.com/en/copilot/concepts/agent-capabilities/choosing-and-delegating-agent-work/agent-management
+- **New page**: https://docs.github.com/en/copilot/reference/customization-cheat-sheet
+- **New page**: https://docs.github.com/en/copilot/tutorials/vibe-coding
+- **New page**: https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/steer-agents
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-integrations/integrate-cloud-agent-with-jira
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/change-mcp-registry
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server
+- **New page**: https://docs.github.com/en/copilot/responsible-use/agents
+- **New page**: https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers
+- **New page**: https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-programmatic-reference
+- **New page**: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context
+- **New page**: https://docs.github.com/en/copilot/concepts/agent-capabilities/choosing-and-delegating-agent-work/researching-with-agents
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/fleet
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/cloud-agent/agent-management
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/administer-copilot-cli-for-your-enterprise
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/about-agent-skills
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/context-management
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/research
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide
+- **Removed page**: https://docs.github.com/en/copilot/concepts/prompting/prompt-engineering
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/rubber-duck
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/lsp-servers
+- **Removed page**: https://docs.github.com/en/copilot/concepts/chat
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/cloud-agent
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-automations
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/enable-copilot-code-review
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/configure-personal-settings/authenticate-to-ghecom
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-in-jetbrains
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/automate-copilot-cli/run-cli-programmatically
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-marketplace
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/enable-custom-models
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-remote-control
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/about-github-agentic-workflows
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/anthropic-claude
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-custom-agents
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/cloud-agent/mcp-and-cloud-agent
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-cli-extensions
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/tool-search
+- **Removed page**: https://docs.github.com/en/copilot/concepts/completions/code-referencing
+- **Removed page**: https://docs.github.com/en/copilot/get-started/plans
+- **Removed page**: https://docs.github.com/en/copilot/get-started/best-practices
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/configure-custom-instructions-in-your-ide/add-repository-instructions-in-your-ide
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models
+- **Removed page**: https://docs.github.com/en/copilot/concepts/models/bring-your-own-key
+- **Removed page**: https://docs.github.com/en/copilot/get-started/cli-quickstart
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/understanding-local-sandboxing
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/monitor-agentic-activity
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/about-plugins
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-automation-rationale-and-approvals
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/autopilot?tool=cli
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/cancel-and-roll-back
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/copilot-cli-in-github-actions
+- **Removed page**: https://docs.github.com/en/copilot/concepts/billing-and-usage/copilot-usage-metrics/copilot-metrics
+- **Removed page**: https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
+- **Removed page**: https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing
+- **Removed page**: https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/budgets
+- **Removed page**: https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/seats-and-billing-cycles
+- **Removed page**: https://docs.github.com/en/copilot/concepts/completions/code-suggestions
+- **Removed page**: https://docs.github.com/en/copilot/concepts/models/overview
+- **Removed page**: https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/about-cloud-and-local-sandboxes
+- **Removed page**: https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion
+- **Removed page**: https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations
+- **Removed page**: https://docs.github.com/en/copilot/get-started
+- **Removed page**: https://docs.github.com/en/copilot/get-started/where-to-use-github-copilot
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/get-started
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-mcp-usage/configure-enterprise-allowlist
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/chat-with-copilot
+- **Removed page**: https://docs.github.com/en/copilot/concepts/enterprise/fedramp-models
+- **Removed page**: https://docs.github.com/en/copilot/concepts/enterprise/default-availability
+- **Removed page**: https://docs.github.com/en/copilot/concepts/enterprise/learning-about-new-features-and-models
+- **Removed page**: https://docs.github.com/en/copilot/concepts/enterprise/mcp-management
+- **Removed page**: https://docs.github.com/en/copilot/concepts/enterprise/opentelemetry
+- **Removed page**: https://docs.github.com/en/copilot/concepts/enterprise/policies
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli
+- **Removed page**: https://docs.github.com/en/copilot/concepts/context/mcp
+- **Removed page**: https://docs.github.com/en/copilot/concepts/context/spaces
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/autopilot
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/download-activity-report
+- **Removed page**: https://docs.github.com/en/copilot/get-started/enterprise-ai-governance
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/agent-apps
+- **Removed page**: https://docs.github.com/en/copilot/concepts/prompting/response-customization
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/hooks
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide?tool=vscode
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/github-copilot-app
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-memory
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/copilot-cli
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/about-third-party-coding-agents
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/comparing-cli-features
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/openai-codex
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-custom-agents
+- **Removed page**: https://docs.github.com/en/copilot/concepts/agents/code-review
+- **Removed page**: https://docs.github.com/en/copilot/concepts/models/fallback-and-lts-models
+- **Removed page**: https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-enterprise-policies
+
+### cursor-docs
+
+- **https://cursor.com/docs/customize-cursor** (score 1, deployment): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and a new 'Team MCP servers' feature for integrations and team collaboration.
+- **https://docs.cursor.com** (score 1, product): The documentation has been updated with new AI models, a new 'Mobile' section for Cloud Agents, and the removal of several older model versions. These changes directly impact the features and agent capabilities of Cursor.
+- **https://cursor.com/docs/api** (score 1, product): The documentation was updated to include a new 'Bugbot API' feature, including its purpose, availability for Enterprise teams, and specific rate limits. Additionally, new Admin API endpoints for Organization Members, Daily Usage, and Spending were added.
+- **https://cursor.com/learn** (score 1, product): The documentation has been updated to include a new section or interface element for 'Agent' capabilities, which is explicitly listed in the monitoring goal. It also introduces a 'Tokenizer' with a specific context limit of 200k, representing a change in technical capabilities/features.
+- **https://cursor.com/docs/get-started/quickstart** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/changelog** (score 1, product): The changelog was updated with several major feature releases including a new iOS mobile app, side chats, conversation search, and expanded agent capabilities like cloud agent hooks and Team MCPs.
+- **https://cursor.com/help** (score 1, pricing): The documentation was updated to include several new features, a new AI model (Grok 4.5), a mobile app, and new billing options for iOS, all of which fall under the user's monitoring goal.
+- **https://cursor.com/docs/agent/overview** (score 1, deployment): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and removed the 'Semantic search' capability from the Agent tools section.
+- **https://cursor.com/docs/agent/agents-window** (score 1, deployment): A new 'Mobile' capability has been added to the Cloud Agents documentation, which directly relates to the goal of tracking agent capabilities and features.
+- **https://cursor.com/docs/agent/agent-review** (score 1, deployment): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and a change in the IDE integration settings for Agent Review starting in version 3.11.
+- **https://cursor.com/docs/agent/plan-mode** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/agent/prompting** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/agent/debug-mode** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/agent/design-mode** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/plugins** (score 1, integration): The documentation introduces significant new features regarding Cloud Agents, MCP (Model Context Protocol) server integration, and plugin management. Specifically, it adds a 'Mobile' section for Cloud Agents, introduces 'Default team marketplaces' for sharing MCP servers across the IDE and CLI, and updates plugin installation modes (Default Off, Default On, Required).
+- **https://cursor.com/docs/rules** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation. Other changes were ignored as they were technical image URL updates (cache busters).
+- **https://cursor.com/docs/skills** (score 1, deployment): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and a comprehensive list of 'Built-in Cursor skills' which details new agent capabilities and IDE integrations like /automate, /canvas, and /review.
+- **https://cursor.com/docs/subagents** (score 1, deployment): The documentation has been updated to include a new 'Mobile' capability for Cloud Agents, a new 'Model parameters' feature for subagents allowing fine-grained control over speed and reasoning effort, and references to a new model version 'gpt-5.6-sol'.
+- **https://cursor.com/docs/hooks** (score 1, deployment): The documentation was updated to include new agent capabilities, specifically adding support for several hooks in Cloud Agents and introducing a new 'Mobile' documentation section. It also details a change in how agents initialize (read-only environments).
+- **https://cursor.com/docs/mcp** (score 1, deployment): The documentation has been updated with significant new features regarding Cloud Agents, MCP (Model Context Protocol) integrations, and enterprise deployment options. Specifically, it introduces mobile support for agents, team marketplaces for MCP distribution, and new OAuth redirect configurations for the desktop app.
+- **https://cursor.com/docs/cloud-agent** (score 1, deployment): The documentation was updated to include a new native iOS app, expanded agent capabilities with a built-in MCP for diagnostics, and a significantly larger list of supported lifecycle hooks for cloud agents.
+- **https://cursor.com/docs/cloud-agent/setup** (score 1, deployment): A new 'Mobile' capability has been added to the Cloud Agents section, and there are functional updates to how pathing and context work within the environment configuration.
+- **https://cursor.com/docs/cloud-agent/capabilities** (score 1, integration): The documentation was updated to include a new 'Mobile' section for Cloud Agents and a significant new feature called 'Cursor Cloud MCP'. This new MCP server provides diagnostic capabilities for agents to inspect runs, environments, and transcripts. Additionally, new administrative controls for team-wide MCP configuration and marketplace integration were added.
+- **https://cursor.com/docs/cloud-agent/choose-runtime** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation.
+- **https://cursor.com/docs/cloud-agent/my-machines** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation.
+- **https://cursor.com/docs/cloud-agent/self-hosted-pool** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/cloud-agent/self-hosted-cloud-run** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/bugbot** (score 1, deployment): The documentation has been updated with significant new features and integration details, including a new Bugbot API for enterprise teams, a new 'Mobile' section for Cloud Agents, and expanded support for Bitbucket Data Center.
+- **https://cursor.com/docs/cloud-agent/automations** (score 1, deployment): The documentation was updated to include Bitbucket Cloud support for Cloud Agent automations and a new 'Mobile' documentation section. It also reorganized and expanded the list of supported source control triggers for GitHub and GitLab.
+- **https://cursor.com/docs/cloud-agent/best-practices** (score 1, integration): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and a significant new section regarding 'Rules' (User, Team, and Repo levels) that agents can now follow to enforce conventions.
+- **https://cursor.com/docs/security-agents** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation, which falls directly under the goal of tracking agent capabilities and features.
+- **https://cursor.com/docs/approval-agents** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation.
+- **https://cursor.com/docs/cloud-agent/security-network** (score 1, deployment): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and a significant restriction regarding 'Privacy Mode (Legacy)' support for agent features.
+- **https://cursor.com/docs/cloud-agent/settings** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation.
+- **https://cursor.com/docs/cloud-agent/api/endpoints** (score 1, pricing): The Admin API documentation has been updated to include new endpoints for managing organization members and viewing organization-level usage and spending data. These are new features for team/organization management.
+- **https://cursor.com/docs/integrations/slack** (score 1, product): The documentation for Cloud Agents and Slack integration has been significantly updated with new capabilities, including a new 'Mobile' section and several new command options for triggering agents on specific machines or self-hosted pools.
+- **https://cursor.com/docs/integrations/microsoft-teams** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/integrations/jira** (score 1, product): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and a new model version ('gpt-5.6-sol') for agent commands, both of which fall under the user's goal of tracking agent capabilities and features.
+- **https://cursor.com/docs/integrations/linear** (score 1, deployment): A new 'Mobile' capability/feature has been added to the Cloud Agents documentation section. Other changes are just technical image hash updates which are ignored.
+- **https://cursor.com/docs/integrations/notion** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/integrations/github** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/integrations/gitlab** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/integrations/azure-devops** (score 1, deployment): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and detailed feature support/limitations for the Azure DevOps integration, which directly relates to the goal of tracking features, agent capabilities, and integrations.
+- **https://cursor.com/docs/reference/sandbox** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/cloud-agent/api/v0** (score 1, pricing): The Admin API documentation has been updated to include new endpoints for managing organization members and viewing organization-level usage and spending data. These are new features for team/organization management.
+- **https://cursor.com/docs/integrations/bitbucket** (score 1, deployment): The documentation has been updated to include support for Bitbucket Data Center (previously unsupported) and new deployment/networking options for Enterprise customers, such as AWS PrivateLink and Cloudflare Tunnels. Additionally, a new 'Mobile' capability for Cloud Agents was added to the navigation.
+- **https://cursor.com/docs/integrations/jetbrains** (score 1, deployment): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and removed 'Codebase understanding' and 'semantic search' from the JetBrains IDE integration features.
+- **https://cursor.com/docs/integrations/xcode** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/reference/deeplinks** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/sdk/typescript** (score 1, deployment): The documentation has been updated with significant new agent capabilities and SDK features, including per-run environment variables for cloud agents, token usage tracking, and a new mobile documentation section.
+- **https://cursor.com/docs/sdk/python** (score 1, deployment): The documentation was updated with significant new features for the Cursor SDK and Cloud Agents, including a new 'Mobile' section, token usage tracking capabilities, and per-run environment variables for cloud agents.
+- **https://cursor.com/docs/cli/overview** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation.
+- **https://cursor.com/docs/cli/installation** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/cli/using** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/cli/changelog** (score 1, product): The documentation was updated with two major release changelogs (June 29 and July 6, 2026) covering new agent capabilities, model routing features, CLI integrations, and a new 'Mobile' documentation section for Cloud Agents.
+- **https://cursor.com/docs/cli/shell-mode** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/cli/acp** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/cli/headless** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation.
+- **https://cursor.com/learn/understanding-your-codebase** (score 1, product): The documentation for the 'Semantic search' feature has been significantly revised and renamed to 'Search by meaning'. A large section explaining the technical implementation (vector embeddings), research statistics on accuracy, and the rationale for combining search tools was removed and replaced with a more concise description of how the Agent integrates these tools.
+- **https://cursor.com/docs/models-and-pricing** (score 1, pricing): The documentation reflects significant changes to supported AI models, pricing structures, and agent capabilities. Specifically, it introduces new GPT-5.6 variants, Grok 4.5, and Claude Sonnet 5, while removing older versions. It also rebrands the 'Auto + Composer' usage pool to 'First-party models' and adds a new 'Mobile' capability for Cloud Agents.
+- **https://cursor.com/docs/models/claude-fable-5** (score 1, product): The documentation has been updated with significant changes to supported AI models, agent capabilities, and model availability, which directly aligns with the monitoring goal.
+- **https://cursor.com/docs/models/claude-opus-4-8** (score 1, deployment): The documentation has been updated with new AI models (GPT-5.6 variants and Grok 4.5), a new 'Mobile' capability for Cloud Agents, and the removal of 'Semantic search' from the Opus 4.8 agent toolset.
+- **https://cursor.com/docs/models/cursor-composer-2-5** (score 1, pricing): The documentation reflects significant updates to supported AI models, agent capabilities (mobile support), and pricing structures for first-party models.
+- **https://cursor.com/docs/models/gemini-3-1-pro** (score 1, deployment): The documentation has been updated with new AI models (GPT-5.6 variants and Grok 4.5), a new 'Mobile' capability for Cloud Agents, and the removal of 'Semantic search' from Gemini 3.1 Pro's supported agent tools.
+- **https://cursor.com/docs/models/gemini-3-5-flash** (score 1, deployment): The documentation reflects significant updates to supported AI models, the addition of a new mobile capability for Cloud Agents, and a change in the feature set for Gemini 3.5 Flash.
+- **https://cursor.com/downloads** (score 1, product): The page has been updated with significant new features including 'Composer 2.5', a new 'Terminal' agent interface, and 'Web' agent capabilities. The version has also been updated from 3.9 to 3.11, with new deployment options for Windows and Linux.
+- **https://cursor.com/docs/cloud-agent/api/webhooks** (score 1, pricing): The Admin API documentation has been updated to include new endpoints for managing organization members and viewing organization-level usage and spending data. These are new features for team/organization management.
+- **https://cursor.com/docs/account/teams/admin-api** (score 1, pricing): The documentation for the Admin API has been updated with new endpoints for organization management and significant clarifications regarding how 'Cursor Token Fees' are applied to specific models (Composer 2.5, Grok 4.5) and request types. This directly impacts the pricing and feature tracking goal.
+- **https://cursor.com/docs/account/organizations/organization-admin-api** (score 1, pricing): The Cursor Admin API documentation has been significantly expanded with new organization-level features, including a new read-only API scope, a new endpoint for listing organization members, and new endpoints for retrieving daily usage and spending data at the organization level. The membership sync functionality was also updated to support multi-team assignments.
+- **https://cursor.com/docs/account/teams/analytics-api** (score 1, pricing): The documentation was updated to include a new 'Bugbot review analytics' API endpoint, which provides detailed data on agent capabilities (Bugbot) including billed costs and finding resolutions. New organization-level admin API links were also added.
+- **https://cursor.com/docs/account/teams/ai-code-tracking-api** (score 1, pricing): The Admin API documentation has been updated to include new endpoints for managing organization members and viewing organization-level usage and spending data. These are new features for team/organization management.
+- **https://cursor.com/docs/account/enterprise/service-accounts** (score 1, deployment): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and reflects a change in the navigation path for managing Service Accounts/API Keys.
+- **https://cursor.com/docs/enterprise/organization-groups** (score 1, integration): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and a new 'Team marketplace access' feature for Enterprise Organization Groups, which falls under the user's interest in agent capabilities and IDE integrations/features.
+- **https://cursor.com/docs/agent/tools/browser** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation. Other changes were ignored as they were mechanical image URL updates.
+- **https://cursor.com/docs/configuration/worktrees** (score 1, deployment): The documentation was updated to include a new 'Mobile' capability for Cloud Agents, which falls directly under the user's goal of tracking agent capabilities and features. Other changes were minor terminology updates (changing 'Editor Window' to 'IDE').
+- **https://cursor.com/docs/account/teams/scim** (score 1, deployment): A new 'Mobile' capability or feature has been added to the Cloud Agents section of the documentation.
+- **https://cursor.com/docs/enterprise** (score 1, deployment): A new documentation section for 'Mobile' has been added under the Cloud Agents category, indicating a new feature or platform capability for Cursor's agents.
+- **https://cursor.com/docs/enterprise/baa** (score 1, deployment): The documentation was updated to include 'Mobile' and 'Cursor for iOS' as a new feature and deployment option for Cloud Agents.
+- **https://cursor.com/docs/enterprise/private-connectivity** (score 1, integration): The documentation was updated to include a new 'Mobile' capability for Cloud Agents and a new integration for Bitbucket Data Center, both of which fall under the user's interest in features, agent capabilities, and IDE integrations.
+- **New page**: https://cursor.com/docs/cloud-agent/mobile
+- **New page**: https://cursor.com/docs/bugbot/legacy-pricing
+- **New page**: https://cursor.com/docs/models/claude-sonnet-5
+- **New page**: https://cursor.com/docs/models/gpt-5-6-luna
+- **New page**: https://cursor.com/docs/models/gpt-5-6-sol
+- **New page**: https://cursor.com/docs/models/gpt-5-6-terra
+- **New page**: https://cursor.com/docs/models/grok-4-5
+- **New page**: https://cursor.com/docs/mcp/install-links
+- **New page**: https://cursor.com/docs/reference/plugins
+- **New page**: https://cursor.com/docs/reference/third-party-hooks
+- **New page**: https://cursor.com/docs/extension-api
+- **New page**: https://cursor.com/docs/cloud-agent/self-hosted-k8s
+- **New page**: https://cursor.com/docs-static/cloud-agents-openapi-v0.yaml
+- **New page**: https://cursor.com/docs/reference/permissions
+- **New page**: https://cursor.com/docs/cli/mcp
+- **Removed page**: https://cursor.com/docs/models/claude-4-6-sonnet
+- **Removed page**: https://cursor.com/docs/models/gpt-5-3-codex
+- **Removed page**: https://cursor.com/docs/models/grok-build-0-1
+- **Removed page**: https://cursor.com/docs/enterprise/model-and-integration-management
+- **Removed page**: https://cursor.com/docs/models/gpt-5-5
+- **Removed page**: https://cursor.com/docs/account/enterprise/cyber-safeguards
+- **Removed page**: https://cursor.com/docs/enterprise/pooled-usage
+- **Removed page**: https://cursor.com/docs/account/enterprise/billing-groups
+- **Removed page**: https://cursor.com/docs/enterprise/compliance-and-monitoring
+- **Removed page**: https://cursor.com/docs/enterprise/endpoint-security
+- **Removed page**: https://cursor.com/docs/agent/tools/search
+- **Removed page**: https://cursor.com/docs/enterprise/organizations
+- **Removed page**: https://cursor.com/docs/enterprise/network-configuration
+- **Removed page**: https://cursor.com/docs/enterprise/privacy-and-data-governance
+- **Removed page**: https://cursor.com/docs/enterprise/llm-safety-and-controls
+
+### factory-docs
+
+- **https://docs.factory.ai** (score 3, deployment): The changes are limited to the removal of a cookie consent banner, the addition of anchor links to headers, and a minor correction to a code snippet URL. None of these changes impact product features, pricing, deployment, security, or competitive positioning.
+- **https://docs.factory.ai/missions/reference.md** (score 1, pricing): The documentation was updated to include new Enterprise Controls for mission configuration and a change in how reasoning effort settings are handled. These changes relate to product features, deployment, and security/governance controls.
+- **https://docs.factory.ai/software-factory/droid-control.md** (score 1, deployment): The documentation for the deployment and installation process of the 'droid-control' plugin has been updated with new required steps, including registering a specific repository and navigating a different UI path. This falls under the 'deployment' category of the monitoring goal.
+- **https://docs.factory.ai/missions/overview** (score 3, integration): The changes are limited to the addition of a cookie consent banner and technical anchor links for section headers. There are no updates to product features, pricing, security, or competitive positioning.
+- **https://docs.factory.ai/enterprise/llm-safety-and-agent-controls** (score 3, product): The changes are purely mechanical formatting updates, specifically adding anchor links to existing section headers. No content regarding product features, pricing, deployment, or security was added, removed, or modified.
+- **https://docs.factory.ai/api-reference/automations-ci.md** (score 1, integration): The documentation has been updated to include functional descriptions for several API endpoints related to CI automation. These additions clarify product features and capabilities, which falls directly under the monitoring goal.
+- **https://docs.factory.ai/sitemap.xml** (score 1, integration): The documentation index has been updated with new pages related to product features (Remote Delegations, Output Styles) and deployment (Windows MSIX), which directly aligns with the monitoring goal.
+- **https://docs.factory.ai/droid-cli/cli-reference.md** (score 1, pricing): The documentation was updated to include a new CLI feature ('--settings' flag) and a new configuration note regarding output formatting, both of which represent functional product features and deployment options.
+- **https://docs.factory.ai/api-reference/computers.md** (score 1, integration): The documentation was updated to include a new API endpoint for recording computer activity, new query parameters for service account management, and functional changes to how computer creation and retrieval work.
+- **New page**: https://docs.factory.ai/enterprise/windows-msix-deployment
+- **New page**: https://docs.factory.ai/agent-readiness/dashboard
+- **New page**: https://docs.factory.ai/api-reference/readiness-reports
+- **New page**: https://docs.factory.ai/changelog/releases/0.106.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.182.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.138.0.json
+- **New page**: https://docs.factory.ai/enterprise/personas
+- **New page**: https://docs.factory.ai/enterprise/internal-plugin-marketplaces
+- **New page**: https://docs.factory.ai/changelog/releases/0.97.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.200.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.215.0.json
+- **New page**: https://docs.factory.ai/harness/agents-md.md
+- **New page**: https://docs.factory.ai/changelog/releases/0.178.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.157.0.json
+- **New page**: https://docs.factory.ai/software-factory/wiki/generate.md
+- **New page**: https://docs.factory.ai/factory-app/quickstart.md
+- **New page**: https://docs.factory.ai/changelog/releases/0.194.0.json
+- **New page**: https://docs.factory.ai/droid-cli/settings.md
+- **New page**: https://docs.factory.ai/changelog/releases/0.212.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.223.0.json
+- **New page**: https://docs.factory.ai/software-factory/wiki/generate
+- **New page**: https://docs.factory.ai/changelog/releases/0.85.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.71.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.74.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.57.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.80.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.146.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.109.1.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.26.8.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.122.0.json
+- **New page**: https://docs.factory.ai/software-factory/triage
+- **New page**: https://docs.factory.ai/changelog/releases/0.55.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.40.0.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.226.1.json
+- **New page**: https://docs.factory.ai/changelog/feed.json
+- **New page**: https://docs.factory.ai/changelog/releases/0.64.0.json
+- **New page**: https://docs.factory.ai/changelog/rss.xml
+- **New page**: https://docs.factory.ai/software-factory/release
+- **Removed page**: https://docs.factory.ai/enterprise/structuring-and-managing-organizations.md
+- **Removed page**: https://docs.factory.ai/software-factory/droid-control
+- **Removed page**: https://docs.factory.ai/software-factory/code-review-ci.md
+- **Removed page**: https://docs.factory.ai/api-reference/analytics.md
+- **Removed page**: https://docs.factory.ai/autonomy-and-safety/sandbox.md
+- **Removed page**: https://docs.factory.ai/api-reference/readiness-reports.md
+- **Removed page**: https://docs.factory.ai/software-factory/code-review
+- **Removed page**: https://docs.factory.ai/api-reference/analytics
+- **Removed page**: https://docs.factory.ai/harness/custom-slash-commands.md
+- **Removed page**: https://docs.factory.ai/api-reference.md
+- **Removed page**: https://docs.factory.ai/harness/subagents
+- **Removed page**: https://docs.factory.ai/api-reference/sessions.md
+- **Removed page**: https://docs.factory.ai/droid-computers/overview.md
+- **Removed page**: https://docs.factory.ai/software-factory/automations.md
+- **Removed page**: https://docs.factory.ai/model-independence/factory-router.md
+- **Removed page**: https://docs.factory.ai/software-factory/wiki/overview.md
+- **Removed page**: https://docs.factory.ai/pricing/organizations.md
+- **Removed page**: https://docs.factory.ai/missions/running-app.md
+- **Removed page**: https://docs.factory.ai/ide-integrations
+- **Removed page**: https://docs.factory.ai/api-reference/service-accounts
+- **Removed page**: https://docs.factory.ai/agent-effectiveness/dashboard.md
+- **Removed page**: https://docs.factory.ai/droid-computers/cloud-templates.md
+- **Removed page**: https://docs.factory.ai/software-factory/incident-response.md
+- **Removed page**: https://docs.factory.ai/factory-app/worktrees.md
+- **Removed page**: https://docs.factory.ai/software-factory/code-review.md
+- **Removed page**: https://docs.factory.ai/changelog/release-notes.md
+- **Removed page**: https://docs.factory.ai/welcome/index.md
+- **Removed page**: https://docs.factory.ai/support.md
+- **Removed page**: https://docs.factory.ai/enterprise/privacy-and-data-flows
+- **Removed page**: https://docs.factory.ai/enterprise/network-and-deployment.md
+- **Removed page**: https://docs.factory.ai/enterprise/network-and-deployment
+- **Removed page**: https://docs.factory.ai/models
+- **Removed page**: https://docs.factory.ai/llms-full.txt
+- **Removed page**: https://docs.factory.ai/autonomy-and-safety/auto-run.md
+- **Removed page**: https://docs.factory.ai/missions/planning.md
+- **Removed page**: https://docs.factory.ai/enterprise/audit-log.md
+- **Removed page**: https://docs.factory.ai/software-factory/overview
+- **Removed page**: https://docs.factory.ai/software-factory/wiki/auto-refresh.md
+
+### coderabbit-docs
+
+- **https://docs.coderabbit.ai** (score 1, integration): A new product feature and documentation page called 'Formal verification' has been added to the 'Pull request reviews' section of the CodeRabbit documentation navigation.
+- **https://docs.coderabbit.ai/cli** (score 3, product): The changes in the diff are limited to tracking parameters in URLs (e.g., 'cr_acquisition_id' values), internal build IDs, deployment IDs, and minor metadata updates in the underlying JSON configuration. There are no changes to product features, pricing, integrations, security, or competitive positioning.
+- **https://docs.coderabbit.ai/management/plans** (score 1, pricing): The documentation updated a link destination for CodeRabbit Agent billing/pricing details from 'carrot-credits' to 'estimate-your-usage', which represents a change in how pricing/usage is documented for this product feature.
+- **https://docs.coderabbit.ai/reference/configuration.md** (score 1, product): The documentation update includes a significant change to a product feature capability (increasing the maximum character limit for Merge Risk Instructions from 3,000 to 32,000 characters) and updates to several integrated tool versions, including a major version upgrade for OpenGrep (v1.33.1 to v2.0.0).
+- **https://docs.coderabbit.ai/pr-reviews/status-check** (score 1, deployment): A new product feature called 'Formal verification' has been added to the CodeRabbit documentation navigation under the 'Pull request reviews' section.
+- **https://docs.coderabbit.ai/changelog.md** (score 1, product): The documentation update introduces two major new product features: 'Formal verification' (using TLA+ model checking to back pull request findings) and 'Tickets for security findings' (integrating with Jira or Linear to file security findings directly into backlogs). These directly match the user's goal of tracking product features and integrations.
+- **https://docs.coderabbit.ai/llms.txt** (score 1, pricing): The documentation was updated to add a new 'Guides' section under 'Triage' detailing automated PR workflows, and references to 'Carrot credits' were renamed to 'Agent credits' under the billing and usage sections.
+- **https://docs.coderabbit.ai/_llms/review.txt** (score 1, pricing): A new product feature documentation page for 'Formal verification' has been added to the CodeRabbit documentation list. This directly relates to tracking changes to product features.
+- **https://docs.coderabbit.ai/configuration/inheritance-and-merging** (score 1, integration): The documentation navigation menu has been updated to include a new product feature page under the 'Pull request reviews' section titled 'Formal verification'. This directly relates to tracking changes to CodeRabbit product features.
+- **https://docs.coderabbit.ai/configuration/resolution** (score 1, deployment): The documentation navigation structure has been updated to include a new product feature/integration called 'Formal verification' under the 'Pull request reviews' section.
+- **https://docs.coderabbit.ai/changelog/rss.xml** (score 1, pricing): The changelog documentation was updated to introduce two major new product features and integrations: 'Formal verification' (using TLA+ model checkers to back pull request findings) and 'Tickets for security findings' (integrating with Jira or Linear to file security findings directly into backlogs).
+- **https://docs.coderabbit.ai/platforms/overview** (score 2, pricing): The changes in the diff are limited to internal metadata, build IDs, client versions, and feature toggle configurations (such as adding 'auth-vite-origin' and removing 'custom-rbac-roles'). There are no changes to the user-facing documentation content, product features, pricing, integrations, security, or competitive positioning.
+- **https://docs.coderabbit.ai/finishing-touches/autofix** (score 1, security): A new product feature called 'Formal verification' has been added to the CodeRabbit documentation navigation under the 'Pull request reviews' section.
+- **https://docs.coderabbit.ai/configuration/file** (score 1, integration): A new product feature called 'Formal verification' has been added to the documentation navigation under the 'Pull request reviews' section.
+- **New page**: https://docs.coderabbit.ai/guide/chat
+- **New page**: https://docs.coderabbit.ai/knowledge-base/web-search
+- **New page**: https://docs.coderabbit.ai/verify/setup
+- **New page**: https://docs.coderabbit.ai/configuration
+- **New page**: https://docs.coderabbit.ai/pr-reviews/missing-reviews
+- **New page**: https://docs.coderabbit.ai/platforms/github-com
+- **New page**: https://docs.coderabbit.ai/configuration/central
+- **New page**: https://docs.coderabbit.ai/pr-reviews/slop-detection
+- **New page**: https://docs.coderabbit.ai/cli/.md
+- **New page**: https://docs.coderabbit.ai/platforms/self-hosted-gitlab
+- **New page**: https://docs.coderabbit.ai/ide/install
+- **New page**: https://docs.coderabbit.ai/guide/code-review
+- **New page**: https://docs.coderabbit.ai/configuration/examples/django.md
+- **New page**: https://docs.coderabbit.ai/management/multi-org
+- **New page**: https://docs.coderabbit.ai/api/guides/pull-request-reviews
+- **New page**: https://docs.coderabbit.ai/ide/release-notes
+- **New page**: https://docs.coderabbit.ai/knowledge-base/code-guidelines
+- **New page**: https://docs.coderabbit.ai/llms-full.txt
+- **New page**: https://docs.coderabbit.ai/cli/cloud-tasks
+- **New page**: https://docs.coderabbit.ai/pr-reviews/review-instructions
+- **New page**: https://docs.coderabbit.ai/self-hosted/overview.md
+- **New page**: https://docs.coderabbit.ai/management/review-usage-dashboard
+- **New page**: https://docs.coderabbit.ai/management/adding-organizations
+- **New page**: https://docs.coderabbit.ai/configuration/branch
+- **New page**: https://docs.coderabbit.ai/configuration/quickstart
+- **New page**: https://docs.coderabbit.ai/knowledge-base/multi-repo-analysis
+- **New page**: https://docs.coderabbit.ai/pr-reviews/when-reviews-run
+- **New page**: https://docs.coderabbit.ai/pr-reviews/missing-reviews.md
+- **New page**: https://docs.coderabbit.ai/api/mcp/tools
+- **New page**: https://docs.coderabbit.ai/overview/architecture
+- **New page**: https://docs.coderabbit.ai/verify/access-and-billing
+- **New page**: https://docs.coderabbit.ai/reference/configuration-v3
+- **New page**: https://docs.coderabbit.ai/guides/commands
+- **New page**: https://docs.coderabbit.ai/pr-reviews/which-files
+- **New page**: https://docs.coderabbit.ai/management/billing
+- **Removed page**: https://docs.coderabbit.ai/cli/skills.md
+- **Removed page**: https://docs.coderabbit.ai/cli/windows
+- **Removed page**: https://docs.coderabbit.ai/verify/setup.md
+- **Removed page**: https://docs.coderabbit.ai/management/plans.md
+- **Removed page**: https://docs.coderabbit.ai/api/authentication
+- **Removed page**: https://docs.coderabbit.ai/getting-started/quickstart
+- **Removed page**: https://docs.coderabbit.ai/pr-reviews/review-instructions.md
+- **Removed page**: https://docs.coderabbit.ai/configuration/guides/all-repositories
+- **Removed page**: https://docs.coderabbit.ai/management/reports
+- **Removed page**: https://docs.coderabbit.ai/configuration/file.md
+- **Removed page**: https://docs.coderabbit.ai/pr-reviews/when-reviews-run.md
+- **Removed page**: https://docs.coderabbit.ai/api/mcp
+- **Removed page**: https://docs.coderabbit.ai/support
+- **Removed page**: https://docs.coderabbit.ai/pr-reviews/cicd-pipeline-analysis
+- **Removed page**: https://docs.coderabbit.ai/management/usage-based-addon
+- **Removed page**: https://docs.coderabbit.ai/agent
+- **Removed page**: https://docs.coderabbit.ai/pr-reviews/walkthroughs.md
+- **Removed page**: https://docs.coderabbit.ai/cli/network-requirements
+- **Removed page**: https://docs.coderabbit.ai/knowledge-base/learnings.md
+- **Removed page**: https://docs.coderabbit.ai/security
+- **Removed page**: https://docs.coderabbit.ai/self-hosted/overview
+- **Removed page**: https://docs.coderabbit.ai/pr-reviews/approval-policies
+- **Removed page**: https://docs.coderabbit.ai/guides/scheduled-reports
+- **Removed page**: https://docs.coderabbit.ai/configuration/resolution.md
+- **Removed page**: https://docs.coderabbit.ai/changelog
+- **Removed page**: https://docs.coderabbit.ai/reference/configuration
+- **Removed page**: https://docs.coderabbit.ai/cli/claude-code-integration
+- **Removed page**: https://docs.coderabbit.ai/cli/headless-cli-integration
+- **Removed page**: https://docs.coderabbit.ai/cli/reference
+- **Removed page**: https://docs.coderabbit.ai/cli/skills
+- **Removed page**: https://docs.coderabbit.ai/faq
+- **Removed page**: https://docs.coderabbit.ai/cli/index
+- **Removed page**: https://docs.coderabbit.ai/pr-reviews/walkthroughs
+- **Removed page**: https://docs.coderabbit.ai/reference/review-commands
+- **Removed page**: https://docs.coderabbit.ai/configuration/settings-map.md
+
+## Sales / Learning Impact
+
+No talk track updates needed this week.
+
+## Next Recommended Action
+
+Review the minor changes above if any look relevant. No action required otherwise.
